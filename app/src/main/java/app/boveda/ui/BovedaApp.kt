@@ -144,12 +144,13 @@ private fun CreateVaultScreen(store: VaultStore, onCreated: () -> Unit) {
             tint = MaterialTheme.colorScheme.primary
         )
         Spacer(Modifier.height(16.dp))
-        Text("Bienvenido a Bóveda", style = MaterialTheme.typography.headlineMedium)
+        Text("Bienvenido a Bóveda", style = MaterialTheme.typography.headlineMedium, color = MaterialTheme.colorScheme.onSurface)
         Spacer(Modifier.height(8.dp))
         Text(
             "Crea tu contraseña maestra. Protege toda la bóveda: " +
                 "si la olvidas, no hay forma de recuperar los datos.",
-            style = MaterialTheme.typography.bodyMedium
+            style = MaterialTheme.typography.bodyMedium,
+            color = MaterialTheme.colorScheme.onSurfaceVariant
         )
         Spacer(Modifier.height(24.dp))
         PasswordField(
@@ -214,7 +215,7 @@ private fun UnlockScreen(store: VaultStore, onUnlocked: () -> Unit) {
             tint = MaterialTheme.colorScheme.primary
         )
         Spacer(Modifier.height(16.dp))
-        Text("Bóveda bloqueada", style = MaterialTheme.typography.headlineMedium)
+        Text("Bóveda bloqueada", style = MaterialTheme.typography.headlineMedium, color = MaterialTheme.colorScheme.onSurface)
         Spacer(Modifier.height(24.dp))
         PasswordField(
             value = password,

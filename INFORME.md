@@ -70,3 +70,5 @@ acceso / tarjeta / nota, con generador integrado) y Generador independiente.
 - Recompilar: `cd ~/muse/proyectos/boveda`, exportar
   ANDROID_HOME=~/muse/herramientas/android-sdk y `./gradlew assembleDebug`.
   Registro de la compilación: build.log en la raíz del proyecto.
+
+- Corrección (2026-12-06): en las pantallas de bienvenida y desbloqueo el título y el texto explicativo se veían negros sobre el fondo oscuro; ahora usan los colores del tema (onSurface / onSurfaceVariant). Sin cambio de versión (sigue 1.0.0).
