@@ -1,0 +1,1 @@
+Primera versión. Bóveda local cifrada (PBKDF2-HMAC-SHA256 + AES-256-GCM) para accesos, tarjetas y notas seguras, con códigos TOTP en vivo, generador de contraseñas y buscador. Diseño Material 3 con interfaz en español. Sin permiso de Internet, sin telemetría y sin anuncios: tus datos nunca salen de tu dispositivo.

@@ -1,0 +1,1 @@
+Bóveda local cifrada para contraseñas, tarjetas y notas

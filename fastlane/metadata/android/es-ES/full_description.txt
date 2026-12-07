@@ -1,0 +1,14 @@
+Bóveda es una bóveda local de contraseñas para Android. Todo se guarda solo en tu dispositivo, cifrado con una contraseña maestra que nunca sale del teléfono.
+
+Funciones:
+- Bóveda cifrada con PBKDF2-HMAC-SHA256 (210 000 iteraciones) y AES-256-GCM
+- Accesos con usuario, contraseña, URL y notas
+- Tarjetas bancarias y notas seguras
+- Códigos TOTP en vivo con cuenta atrás para tus inicios de sesión con doble factor
+- Generador de contraseñas integrado y buscador rápido
+- Diseño Material 3 / Material You, temas claro y oscuro
+- Interfaz en español
+
+Privacidad ante todo: Bóveda no pide el permiso de Internet, así que técnicamente no puede enviar tus datos a ningún sitio. Sin telemetría, sin analíticas, sin anuncios, sin cuenta y sin nube. Tu bóveda es un único archivo cifrado en tu dispositivo, protegido por tu contraseña maestra.
+
+Bóveda es software libre y de código abierto, publicado bajo la licencia Apache 2.0. El código fuente está disponible en GitHub.

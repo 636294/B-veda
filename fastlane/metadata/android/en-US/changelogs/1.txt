@@ -1,0 +1,1 @@
+First release. Encrypted local vault (PBKDF2-HMAC-SHA256 + AES-256-GCM) for logins, cards and secure notes, with live TOTP codes, a password generator and search. Material 3 design with a Spanish interface. No Internet permission, no telemetry, no ads: your data never leaves your device.

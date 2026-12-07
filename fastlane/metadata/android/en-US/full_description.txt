@@ -1,0 +1,14 @@
+Bóveda is a local password vault for Android. Everything is stored only on your device, encrypted with a master password that never leaves the phone.
+
+Features:
+- Vault encrypted with PBKDF2-HMAC-SHA256 (210,000 iterations) and AES-256-GCM
+- Logins with usernames, passwords, URLs and notes
+- Bank cards and secure notes
+- Live TOTP codes with countdown for your two-factor logins
+- Built-in password generator and fast search
+- Material 3 / Material You design, light and dark themes
+- Interface in Spanish
+
+Privacy first: Bóveda does not request the Internet permission, so it technically cannot send your data anywhere. No telemetry, no analytics, no ads, no account, no cloud. Your vault is a single encrypted file on your device, protected by your master password.
+
+Bóveda is free and open source software, released under the Apache License 2.0. The source code is available on GitHub.
